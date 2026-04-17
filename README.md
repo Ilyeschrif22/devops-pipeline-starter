@@ -33,7 +33,7 @@ docker exec jenkins cat /var/jenkins_home/secrets/initialAdminPassword
 
 Open **http://localhost:8080** in your browser and paste the password in when prompted. Then install the suggested plugins before proceeding.
 
----
+
 
 ### Install Kubernetes Tools
 
@@ -80,13 +80,6 @@ Kubernetes Cluster (kubeadm)
    v
 Pods (React + Node + MongoDB)
 ```
-
-**User request flow:**
-```
-User -> Ingress -> Kubernetes Service -> Pods
-```
-
----
 
 ## Repository Structure
 
@@ -162,8 +155,6 @@ docker build -t mern-frontend ./frontend
 docker run -p 5000:5000 mern-backend
 docker run -p 3000:80 mern-frontend
 ```
-
----
 
 ## Step 3 — Push Images to DockerHub
 
