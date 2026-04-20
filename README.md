@@ -242,6 +242,13 @@ spec:
 ## Step 5 — Deploy to Kubernetes
 
 ```bash
+# Add user to the Docker group
+sudo usermod -aG docker $USER
+newgrp docker
+
+# Start Kubernetes (Minikube)
+minikube start --driver=docker
+
 # Apply all manifests
 kubectl apply -f k8s/
 
@@ -252,7 +259,7 @@ kubectl get pods
 kubectl get svc
 ```
 
----
+
 
 ## Step 6 — Install Jenkins
 
