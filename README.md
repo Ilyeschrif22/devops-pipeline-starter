@@ -33,6 +33,17 @@ docker exec jenkins cat /var/jenkins_home/secrets/initialAdminPassword
 
 Open **http://localhost:8080** in your browser and paste the password in when prompted. Then install the suggested plugins before proceeding.
 
+### Install Sonarqube 
+
+```bash 
+docker run -d \
+  --name sonarqube \
+  -p 9000:9000 \
+  -v $(pwd)/sonar_data:/opt/sonarqube/data \
+  -v $(pwd)/sonar_extensions:/opt/sonarqube/extensions \
+  -v $(pwd)/sonar_logs:/opt/sonarqube/logs \
+  sonarqube:latest
+```
 
 
 ### Install Kubernetes Tools
