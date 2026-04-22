@@ -1,4 +1,4 @@
-# MERN App — DevOps Deployment Pipeline
+# MERN App : DevOps Deployment Pipeline
 
 A full CI/CD pipeline deploying a MERN (MongoDB, Express, React, Node.js) application using : 
 
